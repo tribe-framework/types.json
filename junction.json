@@ -75,19 +75,6 @@
         "list_field": true,
         "list_search": false,
         "list_sort": true
-      },
-      {
-        "input_slug": "url",
-        "input_type": "text",
-        "var_type": "string",
-        "input_placeholder": "Blueprint file's URL",
-        "input_unique": false
-      },
-      {
-        "input_slug": "files",
-        "input_placeholder": "Upload blueprint's JSON file",
-        "input_type": "file_uploader",
-        "input_unique": false
       }
     ]
   },
