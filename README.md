@@ -493,30 +493,12 @@ Study this example blueprint for a news media organization to understand the exp
 8. **Follow Junction Rules**: Always validate against the critical rules (sendable=false, file_uploader placement, etc.)
 9. **Design for Interconnection**: Embrace the "Library of Babel" philosophy with rich data relationships
 
-## Junction AI Deliverables
+## AI Response Format
 
-When implementing Junction blueprints, AI responses must provide:
+When an AI generates a blueprint, its entire response must be the types.json object and nothing else, so that the response can be pasted directly into the "Paste a blueprint" textarea in Junction.
 
-### 1. consultation.html
-
-A three-paragraph HTML consultation summary with:
-
-- **First two paragraphs**: Implementation strategy and initial steps for effective blueprint deployment
-- **Third paragraph**: Data analysis possibilities and future value of the structured asset
-- **Tone**: Polite and suggestive language (use "could" instead of "should")
-- **Voice**: Professional "we" perspective representing Junction AI
-
-### 2. types.json
-
-Valid JSON blueprint file following all Junction rules and best practices
-
-### AI Response Format
-
-A single JSON response with "html" and "json" keys for programmatic parsing:
-
-```json
-{
-  "html": "consultation content",
-  "json": "blueprint content"
-}
-```
+- The response starts with `{` and ends with `}`
+- The response is valid JSON that parses without modification
+- The top-level keys are type slugs, as described in File Structure
+- The response contains no Markdown code fences, no wrapper object, no comments and no text before or after the JSON
+- The blueprint follows every rule in Critical Junction Rules and Content Requirements
