@@ -214,6 +214,7 @@ For public-facing content, include these standard modules:
 
 1. **File Uploader Placement**: Place `file_uploader` modules at the end of the modules array
 2. **File Uploader Requirements**: Only include when the type has at least one URL field AND requires photo/document uploads
+   - `single-file`, `csv-file`, `html-file` and `md-file` are ordinary fields with `var_type` `json`. Rules 1 and 2 do not apply to them, and a type may have several of them.
 3. **Sendable Property**: Always set `sendable: false` for all types
 4. **Reserved Names**: `input_slug` cannot be "type", "slug", or "id" (auto-generated fields)
 5. **Type Naming**: No type can have name/slug value "type"
