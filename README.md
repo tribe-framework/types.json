@@ -100,6 +100,7 @@ Each module in the modules array defines a single field with the following prope
 
 - `editorjs`: Rich text editor for structured content
 - `file_uploader`: File upload interface
+- `single-file`: Single file upload of any allowed type (`var_type`: `json`)
 - `csv-file`: Single `.csv` file upload (`var_type`: `json`)
 - `html-file`: Single `.html` file upload (`var_type`: `json`)
 - `md-file`: Single `.md` file upload (`var_type`: `json`)
