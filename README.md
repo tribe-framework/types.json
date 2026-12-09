@@ -100,6 +100,9 @@ Each module in the modules array defines a single field with the following prope
 
 - `editorjs`: Rich text editor for structured content
 - `file_uploader`: File upload interface
+- `csv-file`: Single `.csv` file upload (`var_type`: `json`)
+- `html-file`: Single `.html` file upload (`var_type`: `json`)
+- `md-file`: Single `.md` file upload (`var_type`: `json`)
 - `select`: Dropdown selection (requires `linked_type` or `input_options`)
 - `textarea`: Multi-line text input (Note: treated as special case, not standard HTML5)
 
